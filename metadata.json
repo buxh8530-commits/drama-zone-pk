@@ -1,0 +1,6 @@
+{
+  "name": "DramaZone PK",
+  "description": "Your Daily Dose of Entertainment. Pakistani dramas, Pakistani movies, Bollywood, Hollywood, celebrity profiles, original reviews, and official trailers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
