@@ -1,0 +1,359 @@
+[
+  {
+    "id": "article-01",
+    "slug": "evolution-of-pakistani-television-storytelling",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Feature",
+      "ur": "نمونہ فیچر مضمون"
+    },
+    "contentType": "opinion",
+    "category": "pakistani-dramas",
+    "title": {
+      "en": "From Stage-Inspired Plays to Location Realism: How Pakistani Drama Visuals Evolved",
+      "ur": "اسٹیج نما ڈراموں سے لوکیشن حقیقت پسندی تک: پاکستانی ڈرامے کی بصری ارتقا"
+    },
+    "excerpt": {
+      "en": "An editorial analysis examining lighting, compact episode pacing, and why restrained writing continues to resonate across Pakistani households.",
+      "ur": "پاکستانی ڈراموں میں روشنی، مختصر اقساط کی رفتار اور سادہ مگر گہرے مکالموں کے اثرات پر ایک اداری تجزیہ۔"
+    },
+    "author": {
+      "name": "Amina Siddiqui",
+      "role": { "en": "Television Critic", "ur": "ٹیلی ویژن ناقد" }
+    },
+    "publishedAt": "2026-02-14",
+    "updatedAt": "2026-03-01",
+    "readingTimeMinutes": 6,
+    "isPopular": true,
+    "image": {
+      "src": "/src/assets/images/hero_cinema_stage_1796449782890.jpg",
+      "alt": {
+        "en": "Television soundstage with warm golden spotlights and cinema camera dolly",
+        "ur": "سنہری اسپاٹ لائٹس اور سنیما کیمرہ ٹریک کے ساتھ ٹی وی اسٹوڈیو کا منظر"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "stage"
+    },
+    "sections": [
+      {
+        "id": "the-living-room-tradition",
+        "heading": {
+          "en": "The Living Room Tradition",
+          "ur": "ڈرائنگ روم ڈرامے کی روایت"
+        },
+        "body": {
+          "en": "For decades, Pakistani television drew its strength from literary scripts written specifically for intimate living-room viewing. Rather than relying on spectacle, writers built tension through unspoken pauses, generational dialogue, and recognizable domestic settings across Karachi and Lahore.",
+          "ur": "کئی دہائیوں تک پاکستانی ٹیلی ویژن کی اصل طاقت ادبی اسکرپٹس اور بامعنی مکالمے رہے ہیں۔ بڑے بصری شور شرابے کے بجائے مصنفین نے خاموش وقفوں اور خاندانی رشتوں کی نزاکتوں کے ذریعے ناظرین کے دلوں میں جگہ بنائی۔"
+        }
+      },
+      {
+        "id": "shift-to-natural-locations",
+        "heading": {
+          "en": "Shift to Natural Locations and Digital Cameras",
+          "ur": "حقیقی لوکیشنز اور ڈیجیٹل کیمروں کی آمد"
+        },
+        "body": {
+          "en": "Over the past fifteen years, digital cinema cameras enabled production houses to leave studio sets behind and film inside real neighborhoods, mountain highways, and historic courtyards. When paired with disciplined 20-to-28 episode arcs, visual realism noticeably deepens audience investment.",
+          "ur": "گزشتہ پندرہ برسوں میں ڈیجیٹل سنیما کیمروں نے پروڈکشن ہاؤسز کو محدود اسٹوڈیوز سے نکال کر حقیقی محلوں، پہاڑی راستوں اور قدیم حویلیوں میں عکس بندی کا موقع دیا۔ جب یہ بصری حقیقت پسندی 20 سے 28 اقساط کی منظم کہانی سے ملتی ہے تو ڈرامے کا اثر دوگنا ہو جاتا ہے۔"
+        }
+      },
+      {
+        "id": "why-pacing-matters",
+        "heading": {
+          "en": "Why Editorial Pacing Still Matters",
+          "ur": "کہانی کی رفتار کیوں اہم ہے"
+        },
+        "body": {
+          "en": "Viewers across Pakistan increasingly gravitate toward serials that respect narrative momentum. Tighter editing and original background scores allow strong performances to shine without stretching minor subplots across unnecessary months.",
+          "ur": "پاکستانی ناظرین اب ایسے ڈراموں کو ترجیح دیتے ہیں جو کہانی کو غیر ضروری طول دیے بغیر آگے بڑھائیں۔ متوازن ایڈیٹنگ اور معیاری پسِ پردہ موسیقی اداکاروں کی محنت کو نکھار دیتی ہے۔"
+        }
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": { "en": "Browse Pakistani Dramas Guide", "ur": "پاکستانی ڈرامے دیکھیں" },
+        "path": "/pakistani-dramas"
+      },
+      {
+        "label": { "en": "Mahira Khan Verified Profile", "ur": "ماہرہ خان پروفائل" },
+        "path": "/celebrities/mahira-khan"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "cinematography-in-modern-pakistani-cinema",
+      "editorial-standards-celebrity-reporting"
+    ],
+    "seo": {
+      "title": {
+        "en": "How Pakistani Drama Visuals Evolved | DramaZone PK",
+        "ur": "پاکستانی ڈراموں کی بصری ارتقا | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "An original editorial essay on Pakistani television cinematography, pacing, and literary storytelling traditions.",
+        "ur": "پاکستانی ٹی وی ڈراموں کی عکس بندی، کہانی کی رفتار اور ادبی روایت پر ایک اصل اداری مضمون۔"
+      }
+    }
+  },
+  {
+    "id": "article-02",
+    "slug": "cinematography-in-modern-pakistani-cinema",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Feature",
+      "ur": "نمونہ فیچر مضمون"
+    },
+    "contentType": "review",
+    "category": "pakistani-movies",
+    "title": {
+      "en": "Craft Over Spectacle: What Defines Standout Pakistani Cinema Today",
+      "ur": "نمائش پر فن کی برتری: جدید پاکستانی سنیما کی شناخت کیا ہے"
+    },
+    "excerpt": {
+      "en": "Exploring how anamorphic framing, regional dialects, and careful sound mixing distinguish memorable Pakistani feature films.",
+      "ur": "جدید پاکستانی فلموں میں کیمرہ فریمنگ، علاقائی لہجوں اور معیاری ساؤنڈ مکسنگ کے کردار کا جائزہ۔"
+    },
+    "author": {
+      "name": "Tariq Mahmood",
+      "role": { "en": "Senior Film Editor", "ur": "سینئر فلم ایڈیٹر" }
+    },
+    "publishedAt": "2026-02-22",
+    "updatedAt": "2026-03-04",
+    "readingTimeMinutes": 5,
+    "isPopular": true,
+    "image": {
+      "alt": {
+        "en": "Editorial typographic plate for Pakistani Cinema Craft analysis",
+        "ur": "پاکستانی سنیما کرافٹ تجزیے کا اداری کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "cinema"
+    },
+    "sections": [
+      {
+        "id": "theatrical-identity",
+        "heading": {
+          "en": "Finding a Theatrical Identity Beyond Television",
+          "ur": "ٹیلی ویژن سے الگ سنیما شناخت کی تلاش"
+        },
+        "body": {
+          "en": "Cinema audiences immediately notice when a theatrical release feels distinct from a two-hour television telefilm. Thoughtful production design, wide-screen composition, and theatrical sound staging transform modest budgets into unforgettable big-screen experiences.",
+          "ur": "سنیما کے ناظرین فوراً محسوس کر لیتے ہیں کہ کون سی فلم بڑے پردے کے تقاضوں کے مطابق بنائی گئی ہے۔ مضبوط پروڈکشن ڈیزائن اور وسیع فریمنگ محدود بجٹ میں بھی بڑا تاثر پیدا کر سکتی ہے۔"
+        }
+      },
+      {
+        "id": "sound-and-dialect",
+        "heading": {
+          "en": "Authentic Regional Voices",
+          "ur": "مقامی لہجوں کی سچائی"
+        },
+        "body": {
+          "en": "Films rooted in specific Pakistani cities and dialects—whether Punjabi folklore, Karachi street rhythms, or northern mountain landscapes—consistently earn deeper critical respect than generic formulas.",
+          "ur": "وہ فلمیں جو پاکستان کے مخصوص شہروں، پنجابی لوک داستانوں یا مقامی ثقافت میں جڑی ہوتی ہیں، ناظرین اور ناقدین کے نزدیک ہمیشہ زیادہ مستند ثابت ہوتی ہیں۔"
+        }
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": { "en": "Explore Pakistani Movies", "ur": "پاکستانی فلمیں دیکھیں" },
+        "path": "/pakistani-movies"
+      },
+      {
+        "label": { "en": "Fawad Khan Verified Profile", "ur": "فواد خان پروفائل" },
+        "path": "/celebrities/fawad-khan"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "evolution-of-pakistani-television-storytelling",
+      "practical-craft-in-global-cinema"
+    ],
+    "seo": {
+      "title": {
+        "en": "What Defines Standout Pakistani Cinema | DramaZone PK",
+        "ur": "جدید پاکستانی سنیما کی شناخت | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Film craft analysis examining sound design, regional storytelling, and cinematography in modern Pakistani movies.",
+        "ur": "جدید پاکستانی فلموں میں ساؤنڈ ڈیزائن، علاقائی کہانی اور عکس بندی کا اداری جائزہ۔"
+      }
+    }
+  },
+  {
+    "id": "article-03",
+    "slug": "editorial-standards-celebrity-reporting",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Reporting Standard",
+      "ur": "نمونہ صحافتی معیار"
+    },
+    "contentType": "reporting",
+    "category": "celebrity-news",
+    "title": {
+      "en": "Covering Celebrity Careers Responsibly: Verification Over Rumor",
+      "ur": "شوبز صحافت میں ذمہ داری: افواہوں کے بجائے تصدیق شدہ حقائق"
+    },
+    "excerpt": {
+      "en": "How DramaZone PK separates verified project announcements and public milestones from speculative social media rumors.",
+      "ur": "ڈرامہ زون پی کے کس طرح تصدیق شدہ فنی اعلانات اور سوشل میڈیا کی غیر مصدقہ افواہوں میں واضح فرق رکھتا ہے۔"
+    },
+    "author": {
+      "name": "Hira Mansoor",
+      "role": { "en": "Managing Editor", "ur": "منیجنگ ایڈیٹر" }
+    },
+    "publishedAt": "2026-02-26",
+    "updatedAt": "2026-03-05",
+    "readingTimeMinutes": 4,
+    "isPopular": true,
+    "image": {
+      "src": "/src/assets/images/celebrity_studio_chair_1796449783745.jpg",
+      "alt": {
+        "en": "Studio portrait of an artist seated in a classic wooden director chair under golden light",
+        "ur": "اسٹوڈیو میں سنہری روشنی میں ڈائریکٹر کرسی پر بیٹھے فنکار کا پورٹریٹ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "portrait"
+    },
+    "sections": [
+      {
+        "id": "privacy-and-accuracy",
+        "heading": {
+          "en": "Respecting Artist Privacy and Public Record",
+          "ur": "فنکاروں کی نجی زندگی کا احترام"
+        },
+        "body": {
+          "en": "Entertainment journalism is strongest when it focuses on craft, confirmed productions, and public cultural contributions. Publishing unverified relationship rumors or fabricated casting notices undermines reader trust and fails basic editorial ethics.",
+          "ur": "تفریحی صحافت اسی وقت معتبر ہوتی ہے جب وہ فن، تصدیق شدہ منصوبوں اور ثقافتی خدمات پر توجہ دے۔ غیر مصدقہ خبریں یا فرضی کاسٹنگ اعلانات قارئین کا اعتماد مجروح کرتے ہیں۔"
+        }
+      },
+      {
+        "id": "how-we-label-news",
+        "heading": {
+          "en": "Clear Distinction Between Reporting and Opinion",
+          "ur": "خبر اور اداری رائے میں واضح فرق"
+        },
+        "body": {
+          "en": "Every article on DramaZone PK clearly identifies whether a piece is verified reporting, an opinion essay, a critical review, or a demonstration guide. We cite official broadcaster statements and verified artist channels whenever covering active industry updates.",
+          "ur": "ڈرامہ زون پی کے پر ہر مضمون واضح طور پر بتاتا ہے کہ آیا یہ تصدیق شدہ رپورٹنگ ہے، اداری رائے ہے، تبصرہ ہے یا نمونہ رہنمائی۔"
+        }
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": { "en": "View Verified Celebrity Profiles", "ur": "مستند فنکار پروفائلز دیکھیں" },
+        "path": "/celebrity-news"
+      },
+      {
+        "label": { "en": "Read Our Editorial Disclaimer", "ur": "ہمارا اعلانِ دستبرداری پڑھیں" },
+        "path": "/disclaimer"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "evolution-of-pakistani-television-storytelling",
+      "practical-craft-in-global-cinema"
+    ],
+    "seo": {
+      "title": {
+        "en": "Responsible Celebrity Journalism Standards | DramaZone PK",
+        "ur": "ذمہ دار شوبز صحافت کے اصول | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Learn how DramaZone PK verifies artist profiles and separates confirmed entertainment reporting from unverified rumors.",
+        "ur": "جانیے کہ ڈرامہ زون پی کے کس طرح شوبز خبروں کی تصدیق کرتا ہے اور افواہوں سے گریز کرتا ہے۔"
+      }
+    }
+  },
+  {
+    "id": "article-04",
+    "slug": "practical-craft-in-global-cinema",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Analysis",
+      "ur": "نمونہ تجزیاتی مضمون"
+    },
+    "contentType": "guide",
+    "category": "hollywood",
+    "title": {
+      "en": "Tactile Cinema: Why Practical Sets and Score Restraint Win Audiences Back",
+      "ur": "حقیقی سیٹس اور متوازن موسیقی: عالمی سنیما میں کلاسیکی انداز کی واپسی"
+    },
+    "excerpt": {
+      "en": "Looking across Bollywood musical staging and Hollywood neo-noir craft to understand why physical textures endure on screen.",
+      "ur": "بالی ووڈ کے کلاسیکی اسٹیج اور ہالی ووڈ کی نیو نوئر تکنیک کے تناظر میں حقیقی سیٹس کی اہمیت کا جائزہ۔"
+    },
+    "author": {
+      "name": "Bilal Raza",
+      "role": { "en": "International Cinema Correspondent", "ur": "عالمی سنیما نامہ نگار" }
+    },
+    "publishedAt": "2026-03-01",
+    "updatedAt": "2026-03-08",
+    "readingTimeMinutes": 5,
+    "isPopular": false,
+    "image": {
+      "alt": {
+        "en": "Editorial artwork plate for Global Cinema Craft analysis",
+        "ur": "عالمی سنیما کرافٹ تجزیے کا اداری کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "hollywood"
+    },
+    "sections": [
+      {
+        "id": "physical-presence",
+        "heading": {
+          "en": "Physical Sets Create Natural Performances",
+          "ur": "حقیقی سیٹس اور فطری اداکاری"
+        },
+        "body": {
+          "en": "Whether on a classical theatre stage in South Asia or an analog restoration desk in a Hollywood noir, actors respond differently when surrounded by real wood, glass, and directional tungsten light.",
+          "ur": "خواہ جنوبی ایشیا کا کوئی کلاسیکی تھیٹر اسٹیج ہو یا ہالی ووڈ کا کوئی اسٹوڈیو، جب اداکار حقیقی اشیاء اور قدرتی روشنی کے درمیان کام کرتے ہیں تو ان کی اداکاری میں فطری گہرائی پیدا ہوتی ہے۔"
+        }
+      },
+      {
+        "id": "tracking-upcoming-releases",
+        "heading": {
+          "en": "Curating Upcoming Releases Without Speculation",
+          "ur": "آنے والی ریلیز کی درست معلومات"
+        },
+        "body": {
+          "en": "Our Upcoming Releases and Trailers sections list projects only when official distributor announcements or verified studio teasers exist, protecting readers from clickbait rumors.",
+          "ur": "ہمارا آنے والی ریلیز اور ٹریلرز کا شعبہ صرف انہی منصوبوں کو شامل کرتا ہے جن کی تصدیق آفیشل ڈسٹری بیوٹرز یا اسٹوڈیوز کی جانب سے ہو چکی ہو۔"
+        }
+      }
+    ],
+    "internalLinks": [
+      {
+        "label": { "en": "Explore Hollywood Coverage", "ur": "ہالی ووڈ سیکشن دیکھیں" },
+        "path": "/hollywood"
+      },
+      {
+        "label": { "en": "Explore Bollywood Coverage", "ur": "بالی ووڈ سیکشن دیکھیں" },
+        "path": "/bollywood"
+      }
+    ],
+    "relatedArticleSlugs": [
+      "cinematography-in-modern-pakistani-cinema",
+      "evolution-of-pakistani-television-storytelling"
+    ],
+    "seo": {
+      "title": {
+        "en": "Tactile Cinema & Practical Sets Analysis | DramaZone PK",
+        "ur": "عالمی سنیما میں حقیقی سیٹس کی اہمیت | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "An editorial guide examining practical set design and score restraint across Hollywood and Bollywood cinema.",
+        "ur": "ہالی ووڈ اور بالی ووڈ سنیما میں عملی سیٹ ڈیزائن اور متوازن موسیقی کا اداری جائزہ۔"
+      }
+    }
+  }
+]

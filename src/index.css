@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-canvas: #0b0c10;
+    --bg-surface: #12141a;
+    --bg-elevated: #181b22;
+    --border-hairline: rgba(245, 243, 238, 0.09);
+    --text-primary: #f5f3ee;
+    --text-secondary: #a8a29e;
+    --accent-gold: #d4af37;
+    --accent-gold-hover: #e5c158;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  html[dir="rtl"] {
+    font-family: "Noto Nastaliq Urdu", "Plus Jakarta Sans", serif;
+  }
+
+  html[dir="rtl"] body {
+    line-height: 2.05;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Playfair Display", Georgia, serif;
+    text-wrap: balance;
+  }
+
+  html[dir="rtl"] h1,
+  html[dir="rtl"] h2,
+  html[dir="rtl"] h3,
+  html[dir="rtl"] .font-display {
+    font-family: "Noto Nastaliq Urdu", "Playfair Display", serif;
+    line-height: 1.85;
+  }
+
+  .font-mono-tabular {
+    font-family: "JetBrains Mono", ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

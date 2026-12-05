@@ -1,0 +1,443 @@
+[
+  {
+    "id": "drama-01",
+    "slug": "lahore-ki-shaam-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "title": {
+      "en": "Lahore Ki Shaam",
+      "ur": "لاہور کی شام"
+    },
+    "genre": {
+      "en": "Social Drama · Family",
+      "ur": "سماجی ڈرامہ · خاندانی"
+    },
+    "channel": {
+      "en": "Pakistani Prime Broadcast (Sample Slot)",
+      "ur": "پاکستانی پرائم براڈکاسٹ (نمونہ)"
+    },
+    "productionHouse": "Walled City Pictures (Sample)",
+    "releaseYear": 2025,
+    "status": "airing",
+    "totalEpisodes": 28,
+    "schedule": {
+      "en": "Sample Weekly Slot — Replace with verified broadcast timing",
+      "ur": "نمونہ ہفتہ وار سلاٹ — تصدیق شدہ وقت شامل کریں"
+    },
+    "rating": 4.4,
+    "trendingRank": 1,
+    "image": {
+      "src": "/src/assets/images/drama_haveli_courtyard_1796449782739.jpg",
+      "alt": {
+        "en": "Twilight courtyard of a heritage haveli in Lahore illuminated by warm lanterns",
+        "ur": "لاہور کی روایتی حویلی کا شام کے وقت لالٹینوں سے روشن صحن"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "drama"
+    },
+    "synopsis": {
+      "en": "Set inside a multi-generational bookstore and courtyard residence near old Lahore, Lahore Ki Shaam examines how three siblings balance heritage preservation against shifting urban ambitions. Written as a showcase template for character-driven television.",
+      "ur": "اندرون لاہور کے ایک قدیم کتب خانے اور حویلی کے پس منظر میں ترتیب دیا گیا یہ نمونہ ڈرامہ تین بہن بھائیوں کی کہانی بیان کرتا ہے جو خاندانی ورثے اور جدید شہری تقاضوں کے درمیان توازن تلاش کر رہے ہیں۔"
+    },
+    "reviewVerdict": {
+      "en": "Measured pacing and understated dialogue elevate a familiar domestic premise. The cinematography honors warm evening interiors without resorting to melodramatic flourishes.",
+      "ur": "متوازن رفتار اور بامعنی مکالمے ایک مانوس گھریلو کہانی کو وقار بخشتے ہیں۔ عکس بندی میں مصنوعی شور شرابے کے بجائے قدرتی روشنی اور ماحول کو ترجیح دی گئی ہے۔"
+    },
+    "cast": [
+      {
+        "name": "Zainab Qureshi (Sample Cast)",
+        "nameUr": "زینب قریشی (نمونہ کردار)",
+        "role": { "en": "Amina — Archivist", "ur": "آمنہ — کتب خانہ نگار" }
+      },
+      {
+        "name": "Hamza Tariq (Sample Cast)",
+        "nameUr": "حمزہ طارق (نمونہ کردار)",
+        "role": { "en": "Salman — Architect", "ur": "سلمان — معمار" }
+      },
+      {
+        "name": "Mahira Khan (Verified Profile Link)",
+        "nameUr": "ماہرہ خان (مستند پروفائل لنک)",
+        "role": { "en": "Editorial Profile Example", "ur": "مستند فنکار تعارف کی مثال" },
+        "celebritySlug": "mahira-khan"
+      }
+    ],
+    "crew": {
+      "director": "Raza Mehmood (Sample)",
+      "writer": "Sadia Farooq (Sample)"
+    },
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "title": { "en": "The Courtyard Ledger", "ur": "حویلی کا رجسٹر" },
+        "airLabel": { "en": "Sample Episode 1", "ur": "نمونہ قسط 1" },
+        "summary": {
+          "en": "The family gathers for the annual inventory of rare Urdu manuscripts, uncovering an unsigned letter proposing the sale of the eastern wing.",
+          "ur": "خاندان نادر اردو مخطوطات کی سالانہ فہرست سازی کے لیے جمع ہوتا ہے جہاں حویلی کے مشرقی حصے کی فروخت سے متعلق ایک غیر دستخط شدہ خط ملتا ہے۔"
+        }
+      },
+      {
+        "episodeNumber": 2,
+        "title": { "en": "Rain Over Anarkali", "ur": "انارکلی پر بارش" },
+        "airLabel": { "en": "Sample Episode 2", "ur": "نمونہ قسط 2" },
+        "summary": {
+          "en": "Amina meets a municipal heritage officer to explore conservation grants, while Salman weighs an overseas studio offer.",
+          "ur": "آمنہ عمارت کے تحفظ کے لیے ورثہ افسر سے ملاقات کرتی ہیں جبکہ سلمان بیرونِ ملک پیشہ ورانہ موقع پر غور کرتے ہیں۔"
+        }
+      }
+    ],
+    "trailer": {
+      "title": {
+        "en": "Official Broadcaster Trailer Guide (Sample Slot)",
+        "ur": "آفیشل براڈکاسٹر ٹریلر رہنمائی (نمونہ)"
+      },
+      "officialChannelUrl": "https://www.youtube.com/@humtv",
+      "availabilityNote": {
+        "en": "Demonstration entry: embed an official YouTube video ID only when verified and embed-enabled by the Pakistani broadcaster.",
+        "ur": "نمونہ اندراج: آفیشل یوٹیوب ٹریلر آئی ڈی صرف متعلقہ پاکستانی چینل کی تصدیق کے بعد شامل کریں۔"
+      }
+    },
+    "officialLinks": [
+      {
+        "label": { "en": "HUM TV Official YouTube Channel", "ur": "ہم ٹی وی آفیشل یوٹیوب چینل" },
+        "url": "https://www.youtube.com/@humtv",
+        "platformType": "youtube"
+      },
+      {
+        "label": { "en": "ARY Digital Official YouTube", "ur": "اے آر وائی ڈیجیٹل آفیشل یوٹیوب" },
+        "url": "https://www.youtube.com/@ARYDigitalasia",
+        "platformType": "broadcaster"
+      }
+    ],
+    "relatedDramaSlugs": ["safar-e-noor-sample", "dastak-e-dil-sample"],
+    "seo": {
+      "title": {
+        "en": "Lahore Ki Shaam (Sample Drama) — Cast, Episodes & Review | DramaZone PK",
+        "ur": "لاہور کی شام (نمونہ ڈرامہ) — اداکار، اقساط اور تبصرہ | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Demonstration drama guide for Lahore Ki Shaam featuring original episode summaries, cast structure, editorial review, and official channel links.",
+        "ur": "لاہور کی شام کا نمونہ ڈرامہ گائیڈ: اصل اقساط کے خلاصے، اداکاروں کی تفصیل اور آفیشل چینل لنکس۔"
+      }
+    }
+  },
+  {
+    "id": "drama-02",
+    "slug": "safar-e-noor-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "title": {
+      "en": "Safar-e-Noor",
+      "ur": "سفرِ نور"
+    },
+    "genre": {
+      "en": "Mystery · Literary Drama",
+      "ur": "اسرار · ادبی ڈرامہ"
+    },
+    "channel": {
+      "en": "National Drama Network (Sample Slot)",
+      "ur": "نیشنل ڈرامہ نیٹ ورک (نمونہ)"
+    },
+    "productionHouse": "Margalla Frame Studios (Sample)",
+    "releaseYear": 2024,
+    "status": "completed",
+    "totalEpisodes": 22,
+    "schedule": {
+      "en": "Completed Limited Series (Sample)",
+      "ur": "مکمل محدود سیریز (نمونہ)"
+    },
+    "rating": 4.6,
+    "trendingRank": 2,
+    "image": {
+      "alt": {
+        "en": "Editorial typographic plate for Safar-e-Noor television showcase",
+        "ur": "سفرِ نور ٹی وی شوکیس کے لیے اداری ٹائپوگرافک کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "stage"
+    },
+    "synopsis": {
+      "en": "A radio producer in Islamabad digitizes decades-old drama tapes from the 1980s and discovers an unfinished serial whose final reel was never broadcast. Original demonstration synopsis.",
+      "ur": "اسلام آباد میں ایک ریڈیو پروڈیوسر 1980 کی دہائی کے پرانے ڈرامہ ٹیپس کو ڈیجیٹل بناتے ہوئے ایک نامکمل سیریل دریافت کرتی ہیں جس کی آخری قسط کبھی نشر نہیں ہوئی تھی۔"
+    },
+    "reviewVerdict": {
+      "en": "Compact 22-episode discipline keeps the narrative taut. Sound design takes center stage, turning archival broadcast rooms into atmospheric spaces.",
+      "ur": "بائیس اقساط کا مختصر دورانیہ کہانی کو گرفت میں رکھتا ہے۔ ساؤنڈ ڈیزائن اور پرانے اسٹوڈیوز کا ماحول اس کی سب سے بڑی خوبی ہے۔"
+    },
+    "cast": [
+      {
+        "name": "Nadia Jamil Showcase Note",
+        "nameUr": "نادیہ جمیل (نمونہ حوالہ)",
+        "role": { "en": "Noor — Sound Archivist", "ur": "نور — صوتی آرکائیوسٹ" }
+      },
+      {
+        "name": "Fawad Khan (Verified Profile Link)",
+        "nameUr": "فواد خان (مستند پروفائل لنک)",
+        "role": { "en": "Editorial Profile Example", "ur": "مستند فنکار تعارف کی مثال" },
+        "celebritySlug": "fawad-khan"
+      }
+    ],
+    "crew": {
+      "director": "Kamran Siddiqui (Sample)",
+      "writer": "Bushra Anjum (Sample)"
+    },
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "title": { "en": "Reel Seventeen", "ur": "ریل سترہ" },
+        "airLabel": { "en": "Sample Episode 1", "ur": "نمونہ قسط 1" },
+        "summary": {
+          "en": "During a basement archive move, Noor locates three unmarked magnetic reels tucked inside a handwritten production log.",
+          "ur": "آرکائیو کی منتقلی کے دوران نور کو ایک پرانے پروڈکشن لاگ کے اندر تین بے نام مقناطیسی ریلز ملتی ہیں۔"
+        }
+      }
+    ],
+    "trailer": {
+      "title": {
+        "en": "Official Broadcaster Portal (Sample)",
+        "ur": "آفیشل نشریاتی پورٹل (نمونہ)"
+      },
+      "officialChannelUrl": "https://www.youtube.com/@GreenEntertainmentTV",
+      "availabilityNote": {
+        "en": "Links directly to verified official broadcaster YouTube channels rather than unauthorized re-uploads.",
+        "ur": "غیر قانونی اپ لوڈز کے بجائے براہِ راست تصدیق شدہ آفیشل چینل کا لنک فراہم کیا گیا ہے۔"
+      }
+    },
+    "officialLinks": [
+      {
+        "label": { "en": "Green Entertainment Official YouTube", "ur": "گرین انٹرٹینمنٹ آفیشل یوٹیوب" },
+        "url": "https://www.youtube.com/@GreenEntertainmentTV",
+        "platformType": "youtube"
+      }
+    ],
+    "relatedDramaSlugs": ["lahore-ki-shaam-sample", "khamosh-kinara-sample"],
+    "seo": {
+      "title": {
+        "en": "Safar-e-Noor (Sample Drama) — Synopsis & Review | DramaZone PK",
+        "ur": "سفرِ نور (نمونہ ڈرامہ) — خلاصہ اور تبصرہ | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Explore the demonstration drama dossier for Safar-e-Noor including original episode guide and official broadcaster references.",
+        "ur": "سفرِ نور کے نمونہ ڈرامہ گائیڈ میں اصل خلاصے اور آفیشل چینل کی معلومات پڑھیں۔"
+      }
+    }
+  },
+  {
+    "id": "drama-03",
+    "slug": "dastak-e-dil-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "title": {
+      "en": "Dastak-e-Dil",
+      "ur": "دستکِ دل"
+    },
+    "genre": {
+      "en": "Romance · Social Commentary",
+      "ur": "رومانوی · سماجی تبصرہ"
+    },
+    "channel": {
+      "en": "Geo / Entertainment Showcase Slot",
+      "ur": "جیو / انٹرٹینمنٹ نمونہ سلاٹ"
+    },
+    "productionHouse": "Clifton Reel Collective (Sample)",
+    "releaseYear": 2025,
+    "status": "airing",
+    "totalEpisodes": 30,
+    "schedule": {
+      "en": "Sample Prime-Time Guide",
+      "ur": "نمونہ پرائم ٹائم گائیڈ"
+    },
+    "rating": 4.1,
+    "trendingRank": 3,
+    "image": {
+      "alt": {
+        "en": "Editorial typographic plate for Dastak-e-Dil showcase",
+        "ur": "دستکِ دل شوکیس کے لیے اداری کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "drama"
+    },
+    "synopsis": {
+      "en": "Two pediatric residents in Karachi navigate demanding hospital rotations and family expectations in a grounded contemporary serial focused on workplace solidarity.",
+      "ur": "کراچی کے ایک اسپتال میں دو نوجوان ڈاکٹرز پیشہ ورانہ ذمہ داریوں اور خاندانی توقعات کے درمیان اپنا راستہ بناتے ہیں۔"
+    },
+    "reviewVerdict": {
+      "en": "Strong ensemble chemistry in the hospital scenes balances slower domestic subplots. A refreshing shift toward working-professional realism.",
+      "ur": "اسپتال کے مناظر میں فنکاروں کی ہم آہنگی متاثر کن ہے اور پیشہ ورانہ زندگی کی حقیقت پسندانہ عکاسی کی گئی ہے۔"
+    },
+    "cast": [
+      {
+        "name": "Sajal Aly (Verified Profile Link)",
+        "nameUr": "سجل علی (مستند پروفائل لنک)",
+        "role": { "en": "Editorial Profile Example", "ur": "مستند فنکار تعارف کی مثال" },
+        "celebritySlug": "sajal-aly"
+      },
+      {
+        "name": "Bilal Hassan (Sample Cast)",
+        "nameUr": "بلال حسن (نمونہ کردار)",
+        "role": { "en": "Dr. Daniyal", "ur": "ڈاکٹر دانیال" }
+      }
+    ],
+    "crew": {
+      "director": "Farhan Alam (Sample)",
+      "writer": "Amna Sheikh (Sample)"
+    },
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "title": { "en": "Night Shift", "ur": "نائٹ شفٹ" },
+        "airLabel": { "en": "Sample Episode 1", "ur": "نمونہ قسط 1" },
+        "summary": {
+          "en": "An unexpected power outage in the ward forces the incoming resident team to coordinate an emergency triage without digital charts.",
+          "ur": "وارڈ میں اچانک بجلی بند ہونے کے بعد نئی ڈاکٹر ٹیم کو بغیر ڈیجیٹل ریکارڈ کے ہنگامی صورتحال سنبھالنی پڑتی ہے۔"
+        }
+      }
+    ],
+    "trailer": {
+      "title": {
+        "en": "Official Broadcaster YouTube Hub",
+        "ur": "آفیشل یوٹیوب مرکز"
+      },
+      "officialChannelUrl": "https://www.youtube.com/@harpalgeotv",
+      "availabilityNote": {
+        "en": "Demonstration record. Replace `youtubeId` with an official broadcaster trailer ID once published.",
+        "ur": "نمونہ ریکارڈ۔ شائع ہونے پر آفیشل چینل کی ویڈیو آئی ڈی شامل کی جا سکتی ہے۔"
+      }
+    },
+    "officialLinks": [
+      {
+        "label": { "en": "HAR PAL GEO Official YouTube", "ur": "ہر پل جیو آفیشل یوٹیوب" },
+        "url": "https://www.youtube.com/@harpalgeotv",
+        "platformType": "youtube"
+      }
+    ],
+    "relatedDramaSlugs": ["lahore-ki-shaam-sample", "safar-e-noor-sample"],
+    "seo": {
+      "title": {
+        "en": "Dastak-e-Dil (Sample Drama) — Cast & Episodes | DramaZone PK",
+        "ur": "دستکِ دل (نمونہ ڈرامہ) — اداکار اور اقساط | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Read the original synopsis, cast breakdown, and episode notes for demonstration drama Dastak-e-Dil.",
+        "ur": "نمونہ ڈرامہ دستکِ دل کا اصل خلاصہ، اداکاروں کی تفصیل اور قسط وار جائزہ پڑھیں۔"
+      }
+    }
+  },
+  {
+    "id": "drama-04",
+    "slug": "khamosh-kinara-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample — Upcoming Template",
+      "ur": "نمونہ تعارفی اندراج — آنے والا ڈرامہ"
+    },
+    "title": {
+      "en": "Khamosh Kinara",
+      "ur": "خاموش کنارہ"
+    },
+    "genre": {
+      "en": "Coastal Drama · Ensemble",
+      "ur": "ساحلی ڈرامہ · اجتماعی کہانی"
+    },
+    "channel": {
+      "en": "Pakistan Television Archive Showcase",
+      "ur": "پاکستان ٹیلی ویژن شوکیس"
+    },
+    "productionHouse": "Makran Shore Productions (Sample)",
+    "releaseYear": 2026,
+    "status": "upcoming-demo",
+    "totalEpisodes": 18,
+    "schedule": {
+      "en": "Upcoming Template — Exact air date pending official broadcaster announcement",
+      "ur": "آنے والا نمونہ — حتمی تاریخ کا اعلان چینل کی تصدیق کے بعد ہوگا"
+    },
+    "rating": 4.3,
+    "image": {
+      "alt": {
+        "en": "Editorial artwork plate for Khamosh Kinara upcoming drama template",
+        "ur": "آنے والے نمونہ ڈرامے خاموش کنارہ کا اداری کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "cinema"
+    },
+    "synopsis": {
+      "en": "A coastal fishing community along Balochistan adapts to ecological change when a marine biologist returns home to document oral folklore and sustainable harbours. Demonstration template for upcoming releases.",
+      "ur": "بلوچستان کے ساحل پر واقع ایک ماہی گیر بستی ماحولیاتی تبدیلیوں کا مقابلہ کرتی ہے جب ایک مقامی محقق اپنی بستی کی کہانیاں محفوظ کرنے واپس آتی ہیں۔"
+    },
+    "reviewVerdict": {
+      "en": "Preview assessment based on the demonstration screenplay outline: promises visual breadth rarely seen on Pakistani prime-time television.",
+      "ur": "نمونہ اسکرپٹ کے جائزے کے مطابق یہ کہانی پاکستانی ٹی وی پر کم دکھائے جانے والے ساحلی ماحول کو نمایاں کرے گی۔"
+    },
+    "cast": [
+      {
+        "name": "Hina Baloch (Sample Cast)",
+        "nameUr": "حنا بلوچ (نمونہ کردار)",
+        "role": { "en": "Mahgul — Marine Researcher", "ur": "ماہ گل — بحری محقق" }
+      }
+    ],
+    "crew": {
+      "director": "Tariq Baloch (Sample)",
+      "writer": "Nighat Mir (Sample)"
+    },
+    "episodes": [
+      {
+        "episodeNumber": 1,
+        "title": { "en": "Low Tide", "ur": "اترتا سمندر" },
+        "airLabel": { "en": "Preview Outline", "ur": "تعارفی خاکہ" },
+        "summary": {
+          "en": "Mahgul returns to Ormara after eight years away, recording interviews with elder boatbuilders as winter tides shift.",
+          "ur": "ماہ گل آٹھ برس بعد اورماڑہ واپس آتی ہیں اور سردیوں کی لہروں کے دوران بزرگ کشتی سازوں کے انٹرویو ریکارڈ کرتی ہیں۔"
+        }
+      }
+    ],
+    "trailer": {
+      "title": {
+        "en": "Official Channel Watchlist",
+        "ur": "آفیشل چینل واچ لسٹ"
+      },
+      "officialChannelUrl": "https://www.youtube.com/@PTVHomeOfficial",
+      "availabilityNote": {
+        "en": "Upcoming demo template: no unconfirmed release date is fabricated.",
+        "ur": "آنے والا نمونہ ٹیمپلیٹ: کوئی غیر مصدقہ تاریخِ اشاعت شامل نہیں کی گئی۔"
+      }
+    },
+    "officialLinks": [
+      {
+        "label": { "en": "PTV Home Official YouTube", "ur": "پی ٹی وی ہوم آفیشل یوٹیوب" },
+        "url": "https://www.youtube.com/@PTVHomeOfficial",
+        "platformType": "broadcaster"
+      }
+    ],
+    "relatedDramaSlugs": ["safar-e-noor-sample", "lahore-ki-shaam-sample"],
+    "seo": {
+      "title": {
+        "en": "Khamosh Kinara (Upcoming Demo) — Preview & Synopsis | DramaZone PK",
+        "ur": "خاموش کنارہ (آنے والا نمونہ) — تعارف اور خلاصہ | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Upcoming Pakistani drama template demonstrating how DramaZone PK covers pre-release previews without fabricating broadcast dates.",
+        "ur": "آنے والے پاکستانی ڈرامے کا نمونہ صفحہ جو بغیر غیر مصدقہ تاریخوں کے تعارفی کوریج دکھاتا ہے۔"
+      }
+    }
+  }
+]

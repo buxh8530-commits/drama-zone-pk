@@ -1,0 +1,242 @@
+[
+  {
+    "id": "celeb-01",
+    "slug": "mahira-khan",
+    "verifiedNotice": {
+      "en": "Verified Public Career Record",
+      "ur": "مستند عوامی فنی ریکارڈ"
+    },
+    "name": {
+      "en": "Mahira Khan",
+      "ur": "ماہرہ خان"
+    },
+    "profession": {
+      "en": "Actress · Producer",
+      "ur": "اداکارہ · پروڈیوسر"
+    },
+    "birthYear": 1984,
+    "hometown": {
+      "en": "Karachi, Pakistan",
+      "ur": "کراچی، پاکستان"
+    },
+    "image": {
+      "alt": {
+        "en": "Editorial monograph portrait card for Mahira Khan",
+        "ur": "ماہرہ خان کا اداری پروفائل کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Typographic Profile Plate (No Unauthorized Photo Scraping)",
+        "ur": "ڈرامہ زون پی کے کا اصل ٹائپوگرافک پروفائل کارڈ"
+      },
+      "motif": "portrait"
+    },
+    "biography": {
+      "en": "Mahira Hafeez Khan is one of Pakistan's most internationally recognized television and film actresses. Beginning her media career as a video jockey in the late 2000s, she transitioned to screen acting with Shoaib Mansoor's acclaimed film Bol (2011) before achieving landmark television popularity as Khirad in Humsafar (2011).",
+      "ur": "ماہرہ حفیظ خان پاکستان کی صفِ اول کی ٹی وی اور فلم اداکارہ ہیں۔ انہوں نے اپنے میڈیا کیریئر کا آغاز وی جے کے طور پر کیا اور 2011 میں شعیب منصور کی فلم بول سے فلمی دنیا میں قدم رکھا، جبکہ اسی سال ڈرامہ سیریل ہمسفر میں خرد کے کردار سے غیر معمولی مقبولیت حاصل کی۔"
+    },
+    "careerOverview": {
+      "en": "Across more than a decade in television and cinema, Mahira Khan has headlined pivotal domestic box-office releases including Bin Roye (2015), Superstar (2019), and The Legend of Maula Jatt (2022), while also expanding into production with independent creative ventures.",
+      "ur": "ایک دہائی سے زائد پر محیط فنی سفر میں ماہرہ خان نے بن روئے (2015)، سپر اسٹار (2019) اور دی لیجنڈ آف مولا جٹ (2022) جیسی نمایاں پاکستانی فلموں میں مرکزی کردار ادا کیے اور پروڈکشن کے میدان میں بھی قدم رکھا۔"
+    },
+    "knownWorks": [
+      {
+        "title": "Bol",
+        "year": 2011,
+        "medium": "film",
+        "roleNote": { "en": "Ayesha — Feature Film Debut", "ur": "عائشہ — پہلی فیچر فلم" }
+      },
+      {
+        "title": "Humsafar",
+        "year": 2011,
+        "medium": "drama",
+        "roleNote": { "en": "Khirad Ashar — Iconic Television Serial", "ur": "خرد عاشر — یادگار ٹی وی ڈرامہ" }
+      },
+      {
+        "title": "Sadqay Tumhare",
+        "year": 2014,
+        "medium": "drama",
+        "roleNote": { "en": "Shano — Period Television Drama", "ur": "شانو — کلاسیکی ٹی وی ڈرامہ" }
+      },
+      {
+        "title": "The Legend of Maula Jatt",
+        "year": 2022,
+        "medium": "film",
+        "roleNote": { "en": "Mukkho Jatti — Punjabi Action Epic", "ur": "مکھو جٹی — پنجابی فلم" }
+      }
+    ],
+    "relatedArticleSlugs": [
+      "evolution-of-pakistani-television-storytelling",
+      "editorial-standards-celebrity-reporting"
+    ],
+    "seo": {
+      "title": {
+        "en": "Mahira Khan — Verified Biography & Filmography | DramaZone PK",
+        "ur": "ماہرہ خان — مستند سوانح اور فنی سفر | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Verified career overview and notable released works of Pakistani actress Mahira Khan on DramaZone PK.",
+        "ur": "پاکستانی اداکارہ ماہرہ خان کا مستند فنی تعارف اور نمایاں ڈراموں و فلموں کی فہرست۔"
+      }
+    }
+  },
+  {
+    "id": "celeb-02",
+    "slug": "fawad-khan",
+    "verifiedNotice": {
+      "en": "Verified Public Career Record",
+      "ur": "مستند عوامی فنی ریکارڈ"
+    },
+    "name": {
+      "en": "Fawad Khan",
+      "ur": "فواد خان"
+    },
+    "profession": {
+      "en": "Actor · Musician",
+      "ur": "اداکار · موسیقار"
+    },
+    "birthYear": 1981,
+    "hometown": {
+      "en": "Karachi / Lahore, Pakistan",
+      "ur": "کراچی / لاہور، پاکستان"
+    },
+    "image": {
+      "alt": {
+        "en": "Editorial monograph portrait card for Fawad Khan",
+        "ur": "فواد خان کا اداری پروفائل کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Typographic Profile Plate (No Unauthorized Photo Scraping)",
+        "ur": "ڈرامہ زون پی کے کا اصل ٹائپوگرافک پروفائل کارڈ"
+      },
+      "motif": "portrait"
+    },
+    "biography": {
+      "en": "Fawad Afzal Khan first gained national attention as the lead vocalist of the Lahore rock band Entity Paradigm before transitioning into television and cinema. His film debut in Khuda Kay Liye (2007) marked a turning point in contemporary Pakistani cinema.",
+      "ur": "فواد افضل خان نے ابتدا میں لاہور کے میوزک بینڈ اینٹیٹی پیراڈائم کے مرکزی گلوکار کی حیثیت سے شہرت پائی۔ 2007 میں شعیب منصور کی فلم خدا کے لیے سے انہوں نے فلمی اداکاری کا آغاز کیا۔"
+    },
+    "careerOverview": {
+      "en": "Khan earned widespread critical acclaim on Pakistani television with Dastaan (2010), Humsafar (2011), and Zindagi Gulzar Hai (2012), followed by international film appearances including Kapoor & Sons (2016) and the landmark Pakistani release The Legend of Maula Jatt (2022).",
+      "ur": "ٹیلی ویژن پر داستان (2010)، ہمسفر (2011) اور زندگی گلزار ہے (2012) نے انہیں غیر معمولی مقبولیت دی، جبکہ فلمی محاذ پر کپور اینڈ سنز (2016) اور دی لیجنڈ آف مولا جٹ (2022) ان کے نمایاں کام ہیں۔"
+    },
+    "knownWorks": [
+      {
+        "title": "Khuda Kay Liye",
+        "year": 2007,
+        "medium": "film",
+        "roleNote": { "en": "Sarmad — Feature Film Debut", "ur": "سرمد — پہلی فلم" }
+      },
+      {
+        "title": "Dastaan",
+        "year": 2010,
+        "medium": "drama",
+        "roleNote": { "en": "Hassan — Historical Television Drama", "ur": "حسن — تاریخی ڈرامہ" }
+      },
+      {
+        "title": "Zindagi Gulzar Hai",
+        "year": 2012,
+        "medium": "drama",
+        "roleNote": { "en": "Zaroon Junaid — Television Serial", "ur": "زرون جنید — مقبول ڈرامہ" }
+      },
+      {
+        "title": "The Legend of Maula Jatt",
+        "year": 2022,
+        "medium": "film",
+        "roleNote": { "en": "Maula Jatt — Action Drama", "ur": "مولا جٹ — مرکزی کردار" }
+      }
+    ],
+    "relatedArticleSlugs": [
+      "cinematography-in-modern-pakistani-cinema",
+      "evolution-of-pakistani-television-storytelling"
+    ],
+    "seo": {
+      "title": {
+        "en": "Fawad Khan — Verified Biography & Known Works | DramaZone PK",
+        "ur": "فواد خان — مستند سوانح اور نمایاں کام | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Verified career overview, television milestones, and filmography of Fawad Khan on DramaZone PK.",
+        "ur": "فواد خان کی مستند سوانح عمری، ڈراموں اور فلموں کا مکمل تعارف۔"
+      }
+    }
+  },
+  {
+    "id": "celeb-03",
+    "slug": "sajal-aly",
+    "verifiedNotice": {
+      "en": "Verified Public Career Record",
+      "ur": "مستند عوامی فنی ریکارڈ"
+    },
+    "name": {
+      "en": "Sajal Aly",
+      "ur": "سجل علی"
+    },
+    "profession": {
+      "en": "Actress",
+      "ur": "اداکارہ"
+    },
+    "birthYear": 1994,
+    "hometown": {
+      "en": "Lahore, Pakistan",
+      "ur": "لاہور، پاکستان"
+    },
+    "image": {
+      "alt": {
+        "en": "Editorial monograph portrait card for Sajal Aly",
+        "ur": "سجل علی کا اداری پروفائل کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Typographic Profile Plate (No Unauthorized Photo Scraping)",
+        "ur": "ڈرامہ زون پی کے کا اصل ٹائپوگرافک پروفائل کارڈ"
+      },
+      "motif": "portrait"
+    },
+    "biography": {
+      "en": "Sajal Aly is celebrated for her nuanced range across contemporary Pakistani television and international cinema. Starting in supporting television roles in 2009, she rapidly became one of the most respected dramatic performers of her generation.",
+      "ur": "سجل علی جدید پاکستانی ٹیلی ویژن اور عالمی سنیما میں اپنی سنجیدہ اور متاثر کن اداکاری کے باعث جانی جاتی ہیں۔ انہوں نے 2009 میں ٹی وی سے آغاز کیا اور مختصر عرصے میں اپنی منفرد شناخت بنائی۔"
+    },
+    "careerOverview": {
+      "en": "Her acclaimed television performances include Yakeen Ka Safar (2017), O Rangreza (2017), Alif (2019), and Sinf-e-Aahan (2021). On the international screen, she appeared in Mom (2017) and Jemima Khan's British romantic comedy What's Love Got to Do with It? (2022).",
+      "ur": "ان کے مقبول ڈراموں میں یقین کا سفر (2017)، او رنگریزا (2017)، الف (2019) اور صنفِ آہن (2021) شامل ہیں۔ فلمی دنیا میں انہوں نے موم (2017) اور بین الاقوامی فلم واٹس لو گاٹ ٹو ڈو ود اٹ (2022) میں کام کیا۔"
+    },
+    "knownWorks": [
+      {
+        "title": "Yakeen Ka Safar",
+        "year": 2017,
+        "medium": "drama",
+        "roleNote": { "en": "Dr. Zubia — Dramatic Lead", "ur": "ڈاکٹر زوبیہ — مرکزی کردار" }
+      },
+      {
+        "title": "Alif",
+        "year": 2019,
+        "medium": "drama",
+        "roleNote": { "en": "Momina Sultan — Spiritual Drama", "ur": "مومنہ سلطان — ادبی و روحانی ڈرامہ" }
+      },
+      {
+        "title": "Sinf-e-Aahan",
+        "year": 2021,
+        "medium": "drama",
+        "roleNote": { "en": "Rabia Safeer — Ensemble Serial", "ur": "رابعہ سفیر — اجتماعی ڈرامہ" }
+      },
+      {
+        "title": "What's Love Got to Do with It?",
+        "year": 2022,
+        "medium": "film",
+        "roleNote": { "en": "Maymouna — International Feature", "ur": "میمونہ — بین الاقوامی فلم" }
+      }
+    ],
+    "relatedArticleSlugs": [
+      "evolution-of-pakistani-television-storytelling",
+      "editorial-standards-celebrity-reporting"
+    ],
+    "seo": {
+      "title": {
+        "en": "Sajal Aly — Verified Biography & Filmography | DramaZone PK",
+        "ur": "سجل علی — مستند سوانح اور فنی سفر | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Explore verified public biography, career highlights, and known works of actress Sajal Aly.",
+        "ur": "اداکارہ سجل علی کی مستند سوانح عمری، فنی سفر اور نمایاں ڈراموں و فلموں کا تعارف۔"
+      }
+    }
+  }
+]

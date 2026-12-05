@@ -1,0 +1,106 @@
+[
+  {
+    "id": "pakistani-dramas",
+    "slug": "pakistani-dramas",
+    "path": "/pakistani-dramas",
+    "name": {
+      "en": "Pakistani Dramas",
+      "ur": "پاکستانی ڈرامے"
+    },
+    "description": {
+      "en": "Original episode guides, cast details, broadcast schedules, and television criticism.",
+      "ur": "پاکستانی ٹی وی ڈراموں کے اصل خلاصے، اداکاروں کی معلومات، اوقاتِ نشریات اور تنقیدی تجزیے۔"
+    }
+  },
+  {
+    "id": "pakistani-movies",
+    "slug": "pakistani-movies",
+    "path": "/pakistani-movies",
+    "name": {
+      "en": "Pakistani Movies",
+      "ur": "پاکستانی فلمیں"
+    },
+    "description": {
+      "en": "Domestic cinema coverage, director spotlights, original reviews, and official viewing links.",
+      "ur": "پاکستانی سنیما کی کوریج، ہدایت کاروں کا تعارف، فلمی تبصرے اور آفیشل پلیٹ فارم لنکس۔"
+    }
+  },
+  {
+    "id": "bollywood",
+    "slug": "bollywood",
+    "path": "/bollywood",
+    "name": {
+      "en": "Bollywood",
+      "ur": "بالی ووڈ"
+    },
+    "description": {
+      "en": "Thoughtful essays, soundtrack analysis, and film reviews from Indian Hindi cinema.",
+      "ur": "ہندوستانی ہندی سنیما، موسیقی اور فلموں پر سنجیدہ اداری مضامین اور تبصرے۔"
+    }
+  },
+  {
+    "id": "hollywood",
+    "slug": "hollywood",
+    "path": "/hollywood",
+    "name": {
+      "en": "Hollywood",
+      "ur": "ہالی ووڈ"
+    },
+    "description": {
+      "en": "International cinema features, craft breakdowns, and official trailer roundups.",
+      "ur": "عالمی ہالی ووڈ سنیما پر فیچر مضامین، فنی تجزیے اور آفیشل ٹریلر رہنمائی۔"
+    }
+  },
+  {
+    "id": "celebrity-news",
+    "slug": "celebrity-news",
+    "path": "/celebrity-news",
+    "name": {
+      "en": "Celebrity News",
+      "ur": "شوبز خبریں"
+    },
+    "description": {
+      "en": "Verified career milestones and respectful artist biographies without unconfirmed gossip.",
+      "ur": "تصدیق شدہ فنی سنگِ میل اور غیر مصدقہ افواہوں سے پاک فنکاروں کے پروفائلز۔"
+    }
+  },
+  {
+    "id": "reviews",
+    "slug": "reviews",
+    "path": "/reviews",
+    "name": {
+      "en": "Reviews",
+      "ur": "تبصرے"
+    },
+    "description": {
+      "en": "Independent editorial reviews evaluating screenplay, direction, pacing, and performance.",
+      "ur": "اسکرین پلے، ہدایت کاری اور اداکاری کا غیر جانبدارانہ اور متوازن اداری جائزہ۔"
+    }
+  },
+  {
+    "id": "upcoming-releases",
+    "slug": "upcoming-releases",
+    "path": "/upcoming-releases",
+    "name": {
+      "en": "Upcoming Releases",
+      "ur": "آنے والی ریلیز"
+    },
+    "description": {
+      "en": "Curated preview showcase and editorial calendar template for forthcoming releases.",
+      "ur": "آنے والے ڈراموں اور فلموں کی تعارفی فہرست اور اشاعتی کیلنڈر۔"
+    }
+  },
+  {
+    "id": "trailers",
+    "slug": "trailers",
+    "path": "/trailers",
+    "name": {
+      "en": "Trailers",
+      "ur": "ٹریلرز"
+    },
+    "description": {
+      "en": "Official broadcaster and studio trailer hub with verified YouTube links.",
+      "ur": "آفیشل نشریاتی اداروں اور اسٹوڈیوز کے تصدیق شدہ ٹریلرز کا مرکز۔"
+    }
+  }
+]

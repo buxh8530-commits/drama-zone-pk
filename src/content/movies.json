@@ -1,0 +1,364 @@
+[
+  {
+    "id": "movie-01",
+    "slug": "karachi-monsoon-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "industry": "pakistani-movies",
+    "title": {
+      "en": "Karachi Monsoon",
+      "ur": "کراچی مون سون"
+    },
+    "releaseDateLabel": {
+      "en": "Sample Release — 2025",
+      "ur": "نمونہ ریلیز — 2025"
+    },
+    "releaseYear": 2025,
+    "country": {
+      "en": "Pakistan",
+      "ur": "پاکستان"
+    },
+    "genre": {
+      "en": "Urban Drama · Anthology",
+      "ur": "شہری ڈرامہ · انتھولوجی"
+    },
+    "runtimeMinutes": 128,
+    "rating": 4.5,
+    "isUpcoming": false,
+    "image": {
+      "src": "/src/assets/images/movie_karachi_skyline_1796449782757.jpg",
+      "alt": {
+        "en": "Rain-slicked coastal boulevard in a metropolis illuminated by golden twilight lamps",
+        "ur": "بارش سے بھیگی ساحلی شاہراہ پر شام کے سنہری برقی قمقموں کا منظر"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "cinema"
+    },
+    "director": "Asadullah Khan (Sample)",
+    "cast": [
+      {
+        "name": "Saad Rehman (Sample Cast)",
+        "nameUr": "سعد رحمان (نمونہ کردار)",
+        "role": { "en": "Tariq — Night Tram Dispatcher", "ur": "طارق — نائٹ ڈسپیچر" }
+      },
+      {
+        "name": "Mehreen Fatima (Sample Cast)",
+        "nameUr": "مہرین فاطمہ (نمونہ کردار)",
+        "role": { "en": "Sana — Photojournalist", "ur": "ثناء — فوٹو جرنلسٹ" }
+      }
+    ],
+    "synopsis": {
+      "en": "Over one August evening of heavy coastal rain across Karachi, three strangers cross paths between Saddar, Burns Road, and Clifton as the city slows to a reflective hush. Demonstration Pakistani cinema showcase entry.",
+      "ur": "اگست کی ایک برسات بھری شام میں کراچی کے علاقوں صدر، برنس روڈ اور کلفٹن کے درمیان تین اجنبیوں کی کہانیاں ایک دوسرے سے جڑ جاتی ہیں۔ پاکستانی سنیما کے لیے نمونہ اندراج۔"
+    },
+    "review": {
+      "en": "Karachi Monsoon treats the city's rain-drenched architecture as an active character. Natural ambient sound, patient wide shots, and unhurried dialogue give this demonstration feature genuine theatrical stature.",
+      "ur": "کراچی مون سون شہر کی بارش اور عمارتوں کو کہانی کے ایک زندہ کردار کے طور پر پیش کرتی ہے۔ قدرتی آوازیں اور متوازن کیمرہ ورک اسے ایک معیاری سنیما تجربہ بناتے ہیں۔"
+    },
+    "trailer": {
+      "title": {
+        "en": "Official Cinema & Distributor Channel Guide",
+        "ur": "آفیشل سنیما اور ڈسٹری بیوٹر چینل رہنمائی"
+      },
+      "officialChannelUrl": "https://www.youtube.com/results?search_query=Pakistani+Official+Movie+Trailers",
+      "availabilityNote": {
+        "en": "Demonstration movie page: attach an official verified YouTube trailer ID before production publishing.",
+        "ur": "نمونہ فلم صفحہ: اشاعت سے قبل تصدیق شدہ آفیشل یوٹیوب ٹریلر آئی ڈی شامل کریں۔"
+      }
+    },
+    "officialViewingLinks": [
+      {
+        "label": { "en": "Nueplex Cinemas Official", "ur": "نیوپلیکس سنیماز آفیشل" },
+        "url": "https://www.nueplex.com/",
+        "platformType": "cinema"
+      },
+      {
+        "label": { "en": "Cinepax Pakistan Official", "ur": "سنی پیکس پاکستان آفیشل" },
+        "url": "https://www.cinepax.com/",
+        "platformType": "cinema"
+      }
+    ],
+    "relatedMovieSlugs": ["indus-echoes-sample", "raag-darbar-sample"],
+    "seo": {
+      "title": {
+        "en": "Karachi Monsoon (Sample Pakistani Film) — Review & Cast | DramaZone PK",
+        "ur": "کراچی مون سون (نمونہ پاکستانی فلم) — تبصرہ اور اداکار | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Demonstration Pakistani movie review page for Karachi Monsoon with synopsis, director notes, and official cinema booking links.",
+        "ur": "پاکستانی فلم کراچی مون سون کا نمونہ صفحہ: خلاصہ، ہدایت کاری اور آفیشل سنیما لنکس۔"
+      }
+    }
+  },
+  {
+    "id": "movie-02",
+    "slug": "indus-echoes-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample — Upcoming Template",
+      "ur": "نمونہ تعارفی اندراج — آنے والی فلم"
+    },
+    "industry": "pakistani-movies",
+    "title": {
+      "en": "Indus Horizon",
+      "ur": "سندھ کا افق"
+    },
+    "releaseDateLabel": {
+      "en": "Upcoming Showcase — TBA",
+      "ur": "آنے والا نمونہ — تاریخ کا اعلان باقی"
+    },
+    "releaseYear": 2026,
+    "country": {
+      "en": "Pakistan",
+      "ur": "پاکستان"
+    },
+    "genre": {
+      "en": "Historical Adventure · Drama",
+      "ur": "تاریخی مہم جوئی · ڈرامہ"
+    },
+    "runtimeMinutes": 142,
+    "rating": 4.4,
+    "isUpcoming": true,
+    "image": {
+      "alt": {
+        "en": "Editorial artwork plate for Indus Horizon Pakistani cinema showcase",
+        "ur": "پاکستانی فلم سندھ کا افق کا اداری کارڈ"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original SVG Editorial Card",
+        "ur": "ڈرامہ زون پی کے کا اصل اداری کارڈ"
+      },
+      "motif": "cinema"
+    },
+    "director": "Waqar Hussain (Sample)",
+    "cast": [
+      {
+        "name": "Junaid Mir (Sample Cast)",
+        "nameUr": "جنید میر (نمونہ کردار)",
+        "role": { "en": "Haider — Cartographer", "ur": "حیدر — نقشہ نگار" }
+      }
+    ],
+    "synopsis": {
+      "en": "A twentieth-century river surveyor documents folk music and wooden boat craftsmanship along the Indus delta. Prepared as an upcoming Pakistani film preview template.",
+      "ur": "بیسویں صدی کا ایک سروے افسر دریائے سندھ کے ڈیلٹا میں لوک موسیقی اور لکڑی کی کشتی سازی کی روایات کو قلمبند کرتا ہے۔"
+    },
+    "review": {
+      "en": "Editorial preview note: structured to celebrate regional heritage without inventing unverified release dates or distribution deals.",
+      "ur": "اداری پیش نظارہ: بغیر کسی غیر مصدقہ ریلیز تاریخ کے علاقائی ورثے اور ثقافت کی عکاسی کے لیے تیار کردہ نمونہ۔"
+    },
+    "trailer": {
+      "title": {
+        "en": "Official Studio Announcement Channel",
+        "ur": "آفیشل اسٹوڈیو اعلان چینل"
+      },
+      "officialChannelUrl": "https://www.youtube.com/",
+      "availabilityNote": {
+        "en": "Pending official theatrical teaser release.",
+        "ur": "آفیشل تھیٹریکل ٹیزر کے اجرا کا انتظار ہے۔"
+      }
+    },
+    "officialViewingLinks": [
+      {
+        "label": { "en": "Atrium Cinemas Karachi", "ur": "ایٹریئم سنیماز کراچی" },
+        "url": "https://www.atriumcinemas.com/",
+        "platformType": "cinema"
+      }
+    ],
+    "relatedMovieSlugs": ["karachi-monsoon-sample", "the-midnight-reel-sample"],
+    "seo": {
+      "title": {
+        "en": "Indus Horizon (Upcoming Demo Film) — Overview | DramaZone PK",
+        "ur": "سندھ کا افق (آنے والی نمونہ فلم) — تعارف | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Upcoming Pakistani cinema preview template for Indus Horizon on DramaZone PK.",
+        "ur": "ڈرامہ زون پی کے پر آنے والی پاکستانی فلم سندھ کا افق کا نمونہ تعارفی صفحہ۔"
+      }
+    }
+  },
+  {
+    "id": "movie-03",
+    "slug": "raag-darbar-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "industry": "bollywood",
+    "title": {
+      "en": "Raag Darbar",
+      "ur": "راگ دربار"
+    },
+    "releaseDateLabel": {
+      "en": "Sample Release — 2025",
+      "ur": "نمونہ ریلیز — 2025"
+    },
+    "releaseYear": 2025,
+    "country": {
+      "en": "India",
+      "ur": "بھارت"
+    },
+    "genre": {
+      "en": "Musical Drama · Period",
+      "ur": "موسیقی پر مبنی ڈرامہ · تاریخی"
+    },
+    "runtimeMinutes": 136,
+    "rating": 4.3,
+    "isUpcoming": false,
+    "image": {
+      "src": "/src/assets/images/bollywood_classical_stage_1796449783396.jpg",
+      "alt": {
+        "en": "Classical auditorium stage lit by a dramatic golden overhead spotlight",
+        "ur": "کلاسیکی تھیٹر اسٹیج پر سنہری اسپاٹ لائٹ کی روشنی"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "bollywood"
+    },
+    "director": "Ananya Deshmukh (Sample)",
+    "cast": [
+      {
+        "name": "Devansh Kapoor (Sample Cast)",
+        "nameUr": "دیونش کپور (نمونہ کردار)",
+        "role": { "en": "Ustad Raghav", "ur": "استاد راگھو" }
+      },
+      {
+        "name": "Meera Sen (Sample Cast)",
+        "nameUr": "میرا سین (نمونہ کردار)",
+        "role": { "en": "Tara — Vocalist", "ur": "تارا — گلوکارہ" }
+      }
+    ],
+    "synopsis": {
+      "en": "Inside a historic theatre guild facing closure, a classical vocalist and her reluctant accompanist stage one final live acoustic recital. Demonstration Bollywood editorial entry.",
+      "ur": "بندش کے خطرے سے دوچار ایک تاریخی تھیٹر میں ایک کلاسیکی گلوکارہ اور ان کے ساتھی سازندے آخری لائیو محفل سجانے کا عزم کرتے ہیں۔"
+    },
+    "review": {
+      "en": "Live-recorded acoustic compositions anchor the film's emotional arc, honoring traditional South Asian ragas with restraint and theatrical warmth.",
+      "ur": "لائیو ریکارڈ کی گئی کلاسیکی موسیقی فلم کی جان ہے جو جنوبی ایشیائی راگوں کو نہایت خوبصورتی اور وقار کے ساتھ پیش کرتی ہے۔"
+    },
+    "trailer": {
+      "title": {
+        "en": "Official Studio Music & Trailer Hub",
+        "ur": "آفیشل اسٹوڈیو موسیقی اور ٹریلر مرکز"
+      },
+      "officialChannelUrl": "https://www.youtube.com/",
+      "availabilityNote": {
+        "en": "Embed official distributor trailer IDs only when verified.",
+        "ur": "صرف تصدیق شدہ آفیشل ڈسٹری بیوٹر ٹریلر شامل کریں۔"
+      }
+    },
+    "officialViewingLinks": [
+      {
+        "label": { "en": "Official Theatrical Listings", "ur": "آفیشل سنیما فہرست" },
+        "url": "https://www.imdb.com/",
+        "platformType": "cinema"
+      }
+    ],
+    "relatedMovieSlugs": ["karachi-monsoon-sample", "the-midnight-reel-sample"],
+    "seo": {
+      "title": {
+        "en": "Raag Darbar (Sample Bollywood Film) — Review | DramaZone PK",
+        "ur": "راگ دربار (نمونہ بالی ووڈ فلم) — تبصرہ | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Original review and editorial dossier for Raag Darbar on DramaZone PK.",
+        "ur": "ڈرامہ زون پی کے پر فلم راگ دربار کا اصل تبصرہ اور اداری جائزہ۔"
+      }
+    }
+  },
+  {
+    "id": "movie-04",
+    "slug": "the-midnight-reel-sample",
+    "isDemo": true,
+    "demoLabel": {
+      "en": "Demonstration Sample",
+      "ur": "نمونہ تعارفی اندراج"
+    },
+    "industry": "hollywood",
+    "title": {
+      "en": "The Midnight Reel",
+      "ur": "دی مڈ نائٹ ریل"
+    },
+    "releaseDateLabel": {
+      "en": "Sample Release — 2024",
+      "ur": "نمونہ ریلیز — 2024"
+    },
+    "releaseYear": 2024,
+    "country": {
+      "en": "United States",
+      "ur": "امریکہ"
+    },
+    "genre": {
+      "en": "Neo-Noir · Cinema Craft",
+      "ur": "نیو نوئر · سنیما کرافٹ"
+    },
+    "runtimeMinutes": 119,
+    "rating": 4.7,
+    "isUpcoming": false,
+    "image": {
+      "src": "/src/assets/images/hollywood_noir_reel_1796449783875.jpg",
+      "alt": {
+        "en": "Vintage 35mm cinema reels and brass anamorphic lens on dark slate",
+        "ur": "تاریک میز پر 35 ملی میٹر فلم ریل اور پیتل کا سنیما لینز"
+      },
+      "usageRights": {
+        "en": "DramaZone PK Original Editorial Illustration (Licensed Studio Asset)",
+        "ur": "ڈرامہ زون پی کے کی اصل اداری تصویر (لائسنس یافتہ)"
+      },
+      "motif": "hollywood"
+    },
+    "director": "Clara Bennett (Sample)",
+    "cast": [
+      {
+        "name": "Julian Mercer (Sample Cast)",
+        "nameUr": "جولین مرسر (نمونہ کردار)",
+        "role": { "en": "Arthur — Film Preservationist", "ur": "آرتھر — فلم محافظ" }
+      }
+    ],
+    "synopsis": {
+      "en": "A restoration specialist working on nitrate prints from 1950s cinema uncovers discrepancies in studio archival records, turning a technical audit into a quiet mystery. Demonstration Hollywood feature.",
+      "ur": "1950 کی دہائی کی پرانی فلموں کی بحالی پر کام کرنے والا ایک ماہر اسٹوڈیو کے آرکائیو میں مشکوک ریکارڈ دریافت کرتا ہے۔ ہالی ووڈ کے لیے نمونہ اندراج۔"
+    },
+    "review": {
+      "en": "Shot on 35mm stock with deliberate chiaroscuro lighting, The Midnight Reel rewards patient viewers with crisp editing and tactile analog detail.",
+      "ur": "35 ملی میٹر فلم پر عمدہ روشنی اور سائے کے امتزاج کے ساتھ عکس بند کی گئی یہ فلم سنجیدہ سنیما شائقین کے لیے ایک بہترین نمونہ ہے۔"
+    },
+    "trailer": {
+      "title": {
+        "en": "Official Studio Trailer Channel",
+        "ur": "آفیشل اسٹوڈیو ٹریلر چینل"
+      },
+      "officialChannelUrl": "https://www.youtube.com/",
+      "availabilityNote": {
+        "en": "Demonstration Hollywood template for international film coverage.",
+        "ur": "عالمی فلموں کی کوریج کے لیے ہالی ووڈ نمونہ ٹیمپلیٹ۔"
+      }
+    },
+    "officialViewingLinks": [
+      {
+        "label": { "en": "Official Streaming Guide (JustWatch)", "ur": "آفیشل اسٹریمنگ گائیڈ (جسٹ واچ)" },
+        "url": "https://www.justwatch.com/",
+        "platformType": "streaming"
+      }
+    ],
+    "relatedMovieSlugs": ["karachi-monsoon-sample", "raag-darbar-sample"],
+    "seo": {
+      "title": {
+        "en": "The Midnight Reel (Sample Hollywood Film) — Review | DramaZone PK",
+        "ur": "دی مڈ نائٹ ریل (نمونہ ہالی ووڈ فلم) — تبصرہ | ڈرامہ زون پی کے"
+      },
+      "description": {
+        "en": "Read our original editorial review and craft analysis for demonstration Hollywood film The Midnight Reel.",
+        "ur": "نمونہ ہالی ووڈ فلم دی مڈ نائٹ ریل کا اصل اداری تبصرہ اور فنی تجزیہ پڑھیں۔"
+      }
+    }
+  }
+]
